@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BijliMitra - a simple community support portal for civic services and healthcare access.">
+  <title>BijliMitra | Community Help</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span> BijliMitra</a>
+    <span class="tagline">Your community, connected</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A helping hand for everyone</p>
+      <h1>Find support.<br><span>Make your community better.</span></h1>
+      <p class="intro">A simple place to discover civic services, find healthcare support, and share community concerns.</p>
+      <a class="primary" href="#services">Explore services</a>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">What do you need?</p>
+        <h2>Community services</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">🏙️</div>
+          <h3>Civic services</h3>
+          <p>Find guidance for roads, streetlights, water supply, sanitation, and other public infrastructure concerns.</p>
+          <a href="#report">Report a concern →</a>
+        </article>
+        <article class="card">
+          <div class="icon">＋</div>
+          <h3>Healthcare access</h3>
+          <p>Look for nearby health facilities and learn where to seek basic healthcare assistance.</p>
+          <a href="#healthcare">Healthcare information →</a>
+        </article>
+        <article class="card">
+          <div class="icon">🤝</div>
+          <h3>Inclusive support</h3>
+          <p>Designed with clear language and simple navigation so more people can find the help they need.</p>
+          <a href="#about">About our approach →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="report" class="section panel">
+      <div>
+        <p class="eyebrow">Help improve your area</p>
+        <h2>Share a community concern</h2>
+        <p class="muted">This demo stores nothing and does not send reports to a government department. It shows how a report form could work.</p>
+      </div>
+      <form id="reportForm">
+        <label for="category">Concern category</label>
+        <select id="category" required>
+          <option value="">Choose a category</option>
+          <option>Roads and potholes</option>
+          <option>Streetlights</option>
+          <option>Water supply</option>
+          <option>Waste and sanitation</option>
+          <option>Other public service</option>
+        </select>
+        <label for="details">Describe the concern</label>
+        <textarea id="details" rows="4" placeholder="Write a short description..." required></textarea>
+        <button class="primary" type="submit">Preview report</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="healthcare" class="section info">
+      <p class="eyebrow">Healthcare access</p>
+      <h2>Need medical help?</h2>
+      <p>For emergencies in India, call <strong>112</strong>. For non-emergency care, contact a verified local health centre or hospital directly. This demo does not provide diagnosis or confirm facility availability.</p>
+    </section>
+
+    <section id="about" class="section info">
+      <p class="eyebrow">Our purpose</p>
+      <h2>Support that is easier to reach</h2>
+      <p>BijliMitra is an early student project concept focused on public infrastructure and civic services, healthcare access, and inclusive community support.</p>
+    </section>
+  </main>
+
+  <footer><span>© 2026 BijliMitra</span><span>Community support prototype</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
